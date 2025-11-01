@@ -1,0 +1,1 @@
+/Users/user/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/user/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/user/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/user/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/user/Projects/calculator-framework/libs/Calculator-1.0.jar
